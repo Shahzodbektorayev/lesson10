@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+
+.login-bg{
+    background-image: url(../src/assets/images/fd9d1149f82b2ead74cabcb8c47273f4713a6493.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
